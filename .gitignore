@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# Local database
+qdrant_data/
+
+# Environment variables and secrets
+.env
+
+# Editor files
+.vscode/
+backend/restap/
